@@ -1,0 +1,239 @@
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.021Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.025Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.031Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.033Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.034Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.035Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.036Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.036Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.037Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.038Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.039Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:47:26.039Z"}
+{"ip":"::1","level":"info","message":"GET /api/health","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:03.878Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"GET /health","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:17.065Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"GET /api/incidents","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:21.902Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"GET /api/reports/dashboard","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:26.919Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:38.339Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:38.340Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /api/reports/dashboard","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:45.765Z","userAgent":"curl/8.16.0"}
+{"error":{"message":"jwt malformed","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:45.766Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:17.458Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:17.458Z","userId":"user-123"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.522Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.527Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.533Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.534Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.535Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.536Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.537Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.537Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.538Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.539Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.540Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:52:50.540Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T17:53:08.852Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T17:53:08.859Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /api/reports/dashboard","service":"sentinelai-backend","timestamp":"2026-01-04T17:53:45.573Z","userAgent":"curl/8.16.0"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T17:53:45.578Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T17:54:26.265Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T17:54:26.267Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /api/reports/dashboard","service":"sentinelai-backend","timestamp":"2026-01-04T17:54:47.254Z","userAgent":"curl/8.16.0"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T17:54:47.256Z"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.930Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.935Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.942Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.944Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.945Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.946Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.946Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.947Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.948Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.949Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.949Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T17:57:39.950Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T17:59:02.728Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T17:59:02.733Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /api/reports/dashboard","service":"sentinelai-backend","timestamp":"2026-01-04T18:00:07.733Z","userAgent":"curl/8.16.0"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T18:00:07.737Z"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.982Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.988Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.994Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.995Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.996Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.996Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.997Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.998Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.998Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:11.999Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:12.000Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:03:12.001Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T18:04:12.448Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T18:04:12.455Z","userId":"user-123"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.326Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.332Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.337Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.340Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.342Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.343Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.344Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.345Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.346Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.349Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.351Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:34.352Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:43.388Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T18:06:43.393Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /api/reports/dashboard","service":"sentinelai-backend","timestamp":"2026-01-04T18:08:00.331Z","userAgent":"curl/8.16.0"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T18:08:00.334Z"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.822Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.828Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.832Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.834Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.836Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.837Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.837Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.838Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.839Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.840Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.840Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:25.841Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:35.796Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:35.802Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /health","service":"sentinelai-backend","timestamp":"2026-01-04T18:10:49.447Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"GET /api/incidents","service":"sentinelai-backend","timestamp":"2026-01-04T18:11:08.330Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"GET /api/ai/analyze-risk","service":"sentinelai-backend","timestamp":"2026-01-04T18:11:22.335Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"GET /api/ai/simulate","service":"sentinelai-backend","timestamp":"2026-01-04T18:11:38.140Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"POST /api/ai/analyze-content","service":"sentinelai-backend","timestamp":"2026-01-04T18:12:23.793Z","userAgent":"curl/8.16.0"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T18:12:23.797Z"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.761Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.766Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.771Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.774Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.775Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.776Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.776Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.777Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.777Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.778Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.779Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:16:39.780Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T18:17:21.281Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T18:17:21.288Z","userId":"user-123"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.879Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.884Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.889Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.890Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.891Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.892Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.892Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.893Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.894Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.894Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.895Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:19:56.896Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T18:21:35.341Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T18:21:35.347Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"POST /api/ai/analyze-content","service":"sentinelai-backend","timestamp":"2026-01-04T18:23:17.036Z","userAgent":"curl/8.16.0"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T18:23:17.039Z"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.978Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.982Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.987Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.988Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.989Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.990Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.991Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.992Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.992Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.993Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.994Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:06.995Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:46.144Z","userAgent":"curl/8.16.0"}
+{"email":"test@example.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T18:25:46.150Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /health","service":"sentinelai-backend","timestamp":"2026-01-04T18:26:41.168Z","userAgent":"curl/8.16.0"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.432Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.437Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.442Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.444Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.445Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.446Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.447Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.447Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.448Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.449Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.449Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:39:23.450Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T18:42:13.038Z","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0"}
+{"email":"admin@sentinelai.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T18:42:13.047Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /health","service":"sentinelai-backend","timestamp":"2026-01-04T18:44:40.083Z","userAgent":"curl/8.16.0"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.882Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.887Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.890Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.891Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.892Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.894Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.894Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.895Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.895Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.896Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.897Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-04T18:52:18.897Z"}
+{"ip":"::1","level":"info","message":"GET /health","service":"sentinelai-backend","timestamp":"2026-01-04T18:59:21.890Z","userAgent":"curl/8.16.0"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-04T18:59:34.804Z","userAgent":"curl/8.16.0"}
+{"email":"admin@sentinelai.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-04T18:59:34.809Z","userId":"user-123"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.521Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.531Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.536Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.538Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.539Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.540Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.541Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.541Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.542Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.543Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.544Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:18:37.544Z"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.872Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.878Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.882Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.883Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.884Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.885Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.886Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.886Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.887Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.888Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.889Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T04:25:02.889Z"}
+{"ip":"::1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-05T04:34:48.272Z","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0"}
+{"email":"admin@sentinelai.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-05T04:34:48.279Z","userId":"user-123"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.671Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.676Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.682Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.683Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.685Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.686Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.686Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.687Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.688Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.689Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.689Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-05T13:52:15.690Z"}
+{"level":"info","message":"SentinelAI Backend server running on port 5000","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.292Z"}
+{"level":"info","message":"Environment: development","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.296Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.300Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.301Z"}
+{"level":"info","message":"Initializing Responsible AI safeguards","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.302Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.303Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.304Z"}
+{"level":"info","message":"Autonomous Response Engine initialized","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.304Z"}
+{"count":3,"level":"info","message":"Default Zero Trust policies loaded","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.305Z"}
+{"level":"info","message":"Incident Management Service initialized","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.306Z"}
+{"count":3,"level":"info","message":"Mock incidents loaded","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.307Z"}
+{"level":"info","message":"Reporting Service initialized","service":"sentinelai-backend","timestamp":"2026-01-06T16:51:15.307Z"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"POST /api/auth/login","service":"sentinelai-backend","timestamp":"2026-01-06T16:55:41.477Z","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"}
+{"email":"titusvaleria556@gmail.com","level":"info","message":"User authenticated","service":"sentinelai-backend","timestamp":"2026-01-06T16:55:41.490Z","userId":"user-123"}
+{"ip":"::1","level":"info","message":"GET /health","service":"sentinelai-backend","timestamp":"2026-01-06T16:56:21.737Z","userAgent":"Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.7462"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"GET /","service":"sentinelai-backend","timestamp":"2026-01-06T16:56:47.205Z","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"GET /health","service":"sentinelai-backend","timestamp":"2026-01-06T16:57:05.631Z","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"}
+{"ip":"::ffff:127.0.0.1","level":"info","message":"GET /favicon.ico","service":"sentinelai-backend","timestamp":"2026-01-06T16:57:05.743Z","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"}

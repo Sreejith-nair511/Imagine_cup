@@ -1,0 +1,7 @@
+{"error":{"message":"jwt malformed","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T17:48:45.766Z"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T17:53:45.578Z"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T17:54:47.256Z"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T18:00:07.737Z"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T18:08:00.334Z"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T18:12:23.797Z"}
+{"error":{"message":"invalid signature","name":"JsonWebTokenError"},"level":"error","message":"Token verification failed","service":"sentinelai-backend","timestamp":"2026-01-04T18:23:17.039Z"}
