@@ -58,13 +58,21 @@ export default function ProtectedLayout({
   const { theme, setTheme } = useTheme()
   const [sidebarOpen, setSidebarOpen] = React.useState(true)
 
+  // Provide a default demo user if none exists
   React.useEffect(() => {
     if (!isLoading && !user) {
-      router.push("/login")
+      // Set a default demo user
+      const defaultUser = {
+        id: "demo-user",
+        name: "Demo User",
+        email: "demo@sentinelai.com",
+        role: "analyst" as const
+      };
+      setUser(defaultUser);
     }
-  }, [user, isLoading, router])
+  }, [user, isLoading, setUser])
 
-  if (isLoading || !user) {
+  if (isLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="flex items-center gap-2">
@@ -75,12 +83,25 @@ export default function ProtectedLayout({
     )
   }
 
-  function handleLogout() {
-    setUser(null)
-    router.push("/login")
+  // If user is still null after loading, provide default user
+  const displayUser = user || {
+    id: "demo-user",
+    name: "Demo User",
+    email: "demo@sentinelai.com",
+    role: "analyst" as const
   }
 
-  const initials = user.name
+  function handleLogout() {
+    // Set a fresh demo user instead of logging out completely
+    setUser({
+      id: "demo-user",
+      name: "Demo User",
+      email: "demo@sentinelai.com",
+      role: "analyst"
+    });
+  }
+
+  const initials = displayUser.name
     .split(" ")
     .map((n) => n[0])
     .join("")
@@ -144,8 +165,8 @@ export default function ProtectedLayout({
                     </AvatarFallback>
                   </Avatar>
                   <div className="flex flex-col items-start flex-1 min-w-0">
-                    <span className="text-sm font-semibold truncate">{user.name}</span>
-                    <span className="text-xs text-sidebar-foreground/70 capitalize font-medium">{user.role}</span>
+                    <span className="text-sm font-semibold truncate">{displayUser.name}</span>
+                    <span className="text-xs text-sidebar-foreground/70 capitalize font-medium">{displayUser.role}</span>
                   </div>
                   <ChevronRight className="w-4 h-4 text-sidebar-foreground/60" />
                 </Button>

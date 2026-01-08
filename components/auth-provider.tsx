@@ -26,6 +26,16 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         } catch {
           // Invalid JSON, ignore
         }
+      } else {
+        // Set a default demo user if no user is stored
+        const defaultUser: User = {
+          id: "demo-user",
+          name: "Demo User",
+          email: "demo@sentinelai.com",
+          role: "analyst"
+        }
+        setUser(defaultUser)
+        localStorage.setItem("sentinelai_user", JSON.stringify(defaultUser))
       }
     }
     setIsLoading(false)
