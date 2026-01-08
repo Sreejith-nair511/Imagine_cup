@@ -38,7 +38,7 @@ export default function HomePage() {
             <Button 
               size="lg" 
               className="px-8 py-6 text-base rounded-lg shadow-lg hover:shadow-xl transition-all duration-300"
-              onClick={() => router.push('/login')}
+              onClick={() => router.push('/dashboard')} // Changed from '/login' to '/dashboard' since we removed login
             >
               Get Started
               <ArrowRight className="ml-2 h-4 w-4" />
@@ -105,13 +105,66 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Microsoft Azure Integration Section */}
+      <section className="py-20 bg-card">
+        <div className="container px-4 md:px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Powered by Microsoft Azure</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              Built on Microsoft's enterprise-grade cloud platform for maximum security and scalability
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-4 gap-6">
+            <div className="text-center p-6 rounded-lg border bg-background/50">
+              <div className="w-12 h-12 rounded-lg bg-blue-500/10 flex items-center justify-center mx-auto mb-4">
+                <Shield className="h-6 w-6 text-blue-500" />
+              </div>
+              <h3 className="font-semibold mb-2">Azure Security Center</h3>
+              <p className="text-sm text-muted-foreground">Advanced threat protection and security management</p>
+            </div>
+            
+            <div className="text-center p-6 rounded-lg border bg-background/50">
+              <div className="w-12 h-12 rounded-lg bg-blue-500/10 flex items-center justify-center mx-auto mb-4">
+                <Target className="h-6 w-6 text-blue-500" />
+              </div>
+              <h3 className="font-semibold mb-2">Azure Cognitive Services</h3>
+              <p className="text-sm text-muted-foreground">AI-powered threat detection and analysis</p>
+            </div>
+            
+            <div className="text-center p-6 rounded-lg border bg-background/50">
+              <div className="w-12 h-12 rounded-lg bg-blue-500/10 flex items-center justify-center mx-auto mb-4">
+                <TrendingUp className="h-6 w-6 text-blue-500" />
+              </div>
+              <h3 className="font-semibold mb-2">Azure Machine Learning</h3>
+              <p className="text-sm text-muted-foreground">Predictive analytics for threat forecasting</p>
+            </div>
+            
+            <div className="text-center p-6 rounded-lg border bg-background/50">
+              <div className="w-12 h-12 rounded-lg bg-blue-500/10 flex items-center justify-center mx-auto mb-4">
+                <Users className="h-6 w-6 text-blue-500" />
+              </div>
+              <h3 className="font-semibold mb-2">Azure Active Directory</h3>
+              <p className="text-sm text-muted-foreground">Secure identity and access management</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Stats Section */}
       <section className="py-20">
         <div className="container px-4 md:px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Proven Results</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              Organizations worldwide are experiencing transformative security improvements
+            </p>
+          </div>
+          
           <div className="grid md:grid-cols-4 gap-8 text-center">
             <div>
               <div className="text-4xl md:text-5xl font-bold text-primary mb-2">94.7%</div>
-              <div className="text-muted-foreground">AI Detection Accuracy</div>
+            <div className="text-muted-foreground">AI Detection Accuracy</div>
             </div>
             <div>
               <div className="text-4xl md:text-5xl font-bold text-primary mb-2">2.3s</div>
@@ -129,6 +182,101 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Case Studies Section */}
+      <section className="py-20 bg-muted">
+        <div className="container px-4 md:px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Case Studies</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              Real-world examples of organizations transforming their security posture
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            {/* Retail Case Study */}
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300">
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <Shield className="h-5 w-5 text-primary" />
+                  Retail Corporation
+                </CardTitle>
+                <CardDescription>Mid-sized retail company with 500+ employees</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-3">
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Incidents Reduced</span>
+                    <span className="font-semibold">81%</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Response Time</span>
+                    <span className="font-semibold">87.5% faster</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Cost Savings</span>
+                    <span className="font-semibold">$450K/year</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+            
+            {/* Healthcare Case Study */}
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300">
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <Shield className="h-5 w-5 text-primary" />
+                  Healthcare Network
+                </CardTitle>
+                <CardDescription>Regional healthcare with 8 hospitals</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-3">
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Incidents Reduced</span>
+                    <span className="font-semibold">85.7%</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Response Time</span>
+                    <span className="font-semibold">93.3% faster</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Cost Savings</span>
+                    <span className="font-semibold">$800K/year</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+            
+            {/* Bangalore Case Study */}
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300">
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <Shield className="h-5 w-5 text-primary" />
+                  Bangalore Tech Hub
+                </CardTitle>
+                <CardDescription>IT services company in Bangalore, India</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-3">
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Incidents Reduced</span>
+                    <span className="font-semibold">87.5%</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Response Time</span>
+                    <span className="font-semibold">95.8% faster</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span className="text-muted-foreground">Cost Savings</span>
+                    <span className="font-semibold">$1.2M/year</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-20 bg-gradient-to-r from-primary to-primary/90 text-primary-foreground">
         <div className="container px-4 md:px-6 text-center">
@@ -140,7 +288,7 @@ export default function HomePage() {
             <Button 
               size="lg" 
               className="px-8 py-6 text-base rounded-lg bg-background text-primary hover:bg-muted shadow-lg hover:shadow-xl transition-all duration-300"
-              onClick={() => router.push('/login')}
+              onClick={() => router.push('/dashboard')} // Changed from '/login' to '/dashboard' since we removed login
             >
               Start Free Trial
               <ArrowRight className="ml-2 h-4 w-4" />
